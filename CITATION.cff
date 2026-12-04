@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+title: "Cross-Country Inflation Analysis"
+authors:
+  - family-names: Jokar
+    given-names: Ehsan
+    orcid: "https://orcid.org/0000-0001-5499-8409"
+repository-code: "https://github.com/ehsanjokaar/cross-country-inflation-analysis"
+type: software
+license: MIT

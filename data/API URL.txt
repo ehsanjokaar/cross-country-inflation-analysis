@@ -1,0 +1,1 @@
+https://api.worldbank.org/v2/country/USA;DEU;JPN;KOR;CHN;IRN;IND;TUR/indicator/FP.CPI.TOTL.ZG?date=1976:2025&format=json&per_page=1000
